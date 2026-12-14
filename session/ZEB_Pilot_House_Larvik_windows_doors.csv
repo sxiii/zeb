@@ -1,0 +1,11 @@
+mark,description,width_mm,height_mm,qty,facade,placed_in_model,sill,source
+V3,Window,2988,2088,1,NE,Yes,by model,Report Fig. A1.4 (p.72)
+V5,Window (tilted upper bay),1140,3090,4,NW,Yes,by model,Report Fig. A1.4 (p.72)
+V7,Window,1340,2088,1,SW,Yes,by model,Report Fig. A1.4 (p.72)
+V6,Window,2988,1340,1,SE,Yes,0.80 m ASSUMED,Report Fig. A1.4; sill assumed
+V8,Window (slit in gabion wall),3000,550,1,NW,Yes,1.00 m ASSUMED,Report Fig. A1.4; sill assumed
+V4,Window (atrium),4500,2590,2,Atrium W/E,Yes,0.00,Report Fig. A1.4 (p.72)
+TV1,Roof light,3600,550,1,Roof,Yes,n/a,Report Fig. A1.4 (p.72)
+YD1,Entrance door,1305,2090,1,NE,Yes,0.00,Report Fig. A1.4 (p.72)
+V1,Escape window (19 deg rotated),614,2058,2,TBC,NO - location TBC,TBC,Report Fig. A1.4; not placed
+V2,Window,1200,1350,1,SE,NO - location TBC,TBC,Report Fig. A1.4; not placed

@@ -1,0 +1,205 @@
+id,name,ifc,ptype,category,material_key,volume,top_area,dx,dy,dz,zmin,zmax,tris
+1,Terrain west,IfcGeographicElement,TERRAIN,Terrain,ground,157.584,160.8,6.7,24.0,0.98,-1.0,-0.02,12
+2,Terrain south,IfcGeographicElement,TERRAIN,Terrain,ground,86.024,87.78,15.4,5.7,0.98,-1.0,-0.02,12
+3,Terrain north,IfcGeographicElement,TERRAIN,Terrain,ground,90.552,92.4,15.4,6.0,0.98,-1.0,-0.02,12
+4,Terrain east (falls to +81.20),IfcGeographicElement,TERRAIN,Terrain,ground,106.044,166.36,6.9,24.0,0.98,-1.0,-0.02,16
+5,Terrain atrium court,IfcGeographicElement,TERRAIN,Terrain,ground,22.197,22.65,3.75,6.04,0.98,-1.0,-0.02,12
+6,Crawl-space ground,IfcGeographicElement,TERRAIN,Terrain,ground,19.311,193.11,15.7,12.3,0.1,-2.75,-2.65,12
+7,Ground floor slab 1,IfcSlab,FLOOR,Slab,slab,43.436,78.97,6.75,11.7,0.55,-0.55,0.0,12
+8,Ground floor slab 2,IfcSlab,FLOOR,Slab,slab,12.293,22.35,3.75,5.96,0.55,-0.55,0.0,12
+9,Ground floor slab 3,IfcSlab,FLOOR,Slab,slab,29.601,53.82,4.6,11.7,0.55,-0.55,0.0,12
+10,Foundation wall 1,IfcWall,SOLIDWALL,Wall - foundation,pile,7.254,4.68,0.4,11.7,1.55,-2.1,-0.55,12
+11,Strip footing 1,IfcFooting,STRIP_FOOTING,Footing,pile,5.791,10.53,0.9,11.7,0.55,-2.65,-2.1,12
+12,Foundation wall 2,IfcWall,SOLIDWALL,Wall - foundation,pile,7.254,4.68,0.4,11.7,1.55,-2.1,-0.55,12
+13,Strip footing 2,IfcFooting,STRIP_FOOTING,Footing,pile,5.792,10.53,0.9,11.7,0.55,-2.65,-2.1,12
+14,Foundation wall 3,IfcWall,SOLIDWALL,Wall - foundation,pile,7.254,4.68,0.4,11.7,1.55,-2.1,-0.55,12
+15,Strip footing 3,IfcFooting,STRIP_FOOTING,Footing,pile,5.791,10.53,0.9,11.7,0.55,-2.65,-2.1,12
+16,Foundation wall 4,IfcWall,SOLIDWALL,Wall - foundation,pile,7.254,4.68,0.4,11.7,1.55,-2.1,-0.55,12
+17,Strip footing 4,IfcFooting,STRIP_FOOTING,Footing,pile,5.791,10.53,0.9,11.7,0.55,-2.65,-2.1,12
+18,First floor slab,IfcSlab,FLOOR,Slab,slab,22.464,74.88,6.4,11.7,0.3,2.62,2.92,12
+19,Bay soffit,IfcSlab,ROOF,Slab,slab,5.353,22.14,1.83,11.7,0.73,3.98,4.71,12
+20,Roof S,IfcRoof,SHED_ROOF,Roof,roof,77.273,118.88,16.53,6.8,6.379,2.086,8.465,12
+21,Roof N,IfcRoof,SHED_ROOF,Roof,roof,49.432,76.05,16.53,4.35,6.379,2.086,8.465,12
+22,Roof mid W,IfcRoof,SHED_ROOF,Roof,roof,2.79,4.29,7.38,0.55,3.229,5.237,8.465,12
+23,Roof mid E,IfcRoof,SHED_ROOF,Roof,roof,2.174,3.34,5.75,0.55,2.667,2.086,4.753,12
+24,TV1 rooflight,IfcWindow,SKYLIGHT,Window / glazing,glass,0.187,1.98,3.4,0.55,1.271,4.653,5.924,12
+25,PV module 1,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.871,8.254,12
+26,PV module 2,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.871,8.254,12
+27,PV module 3,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.871,8.254,12
+28,PV module 4,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.871,8.254,12
+29,PV module 5,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.871,8.254,12
+30,PV module 6,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.871,8.254,12
+31,PV module 7,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.871,8.254,12
+32,PV module 8,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.532,7.914,12
+33,PV module 9,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.532,7.914,12
+34,PV module 10,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.532,7.914,12
+35,PV module 11,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.532,7.914,12
+36,PV module 12,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.532,7.914,12
+37,PV module 13,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.532,7.914,12
+38,PV module 14,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.532,7.914,12
+39,PV module 15,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.193,7.575,12
+40,PV module 16,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.193,7.575,12
+41,PV module 17,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.193,7.575,12
+42,PV module 18,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.193,7.575,12
+43,PV module 19,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.193,7.575,12
+44,PV module 20,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.193,7.575,12
+45,PV module 21,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,7.193,7.575,12
+46,PV module 22,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.854,7.236,12
+47,PV module 23,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.854,7.236,12
+48,PV module 24,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.854,7.236,12
+49,PV module 25,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.854,7.236,12
+50,PV module 26,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.854,7.236,12
+51,PV module 27,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.854,7.236,12
+52,PV module 28,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.854,7.236,12
+53,PV module 29,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.515,6.897,12
+54,PV module 30,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.515,6.897,12
+55,PV module 31,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.515,6.897,12
+56,PV module 32,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.515,6.897,12
+57,PV module 33,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.515,6.897,12
+58,PV module 34,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.515,6.897,12
+59,PV module 35,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.515,6.897,12
+60,PV module 36,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.175,6.558,12
+61,PV module 37,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.175,6.558,12
+62,PV module 38,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.175,6.558,12
+63,PV module 39,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.175,6.558,12
+64,PV module 40,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.175,6.558,12
+65,PV module 41,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.175,6.558,12
+66,PV module 42,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,6.175,6.558,12
+67,PV module 43,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,5.836,6.219,12
+68,PV module 44,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,5.836,6.219,12
+69,PV module 45,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,5.836,6.219,12
+70,PV module 46,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,5.497,5.879,12
+71,PV module 47,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,5.497,5.879,12
+72,PV module 48,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,5.497,5.879,12
+73,PV module 49,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,5.158,5.54,12
+74,PV module 50,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,5.158,5.54,12
+75,PV module 51,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,5.158,5.54,12
+76,PV module 52,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.819,5.201,12
+77,PV module 53,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.819,5.201,12
+78,PV module 54,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.819,5.201,12
+79,PV module 55,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.48,4.862,12
+80,PV module 56,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.48,4.862,12
+81,PV module 57,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.48,4.862,12
+82,PV module 58,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.141,4.523,12
+83,PV module 59,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.141,4.523,12
+84,PV module 60,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.141,4.523,12
+85,PV module 61,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.141,4.523,12
+86,PV module 62,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.141,4.523,12
+87,PV module 63,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.141,4.523,12
+88,PV module 64,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,4.141,4.523,12
+89,PV module 65,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.801,4.184,12
+90,PV module 66,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.801,4.184,12
+91,PV module 67,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.801,4.184,12
+92,PV module 68,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.801,4.184,12
+93,PV module 69,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.801,4.184,12
+94,PV module 70,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.801,4.184,12
+95,PV module 71,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.801,4.184,12
+96,PV module 72,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.462,3.844,12
+97,PV module 73,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.462,3.844,12
+98,PV module 74,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.462,3.844,12
+99,PV module 75,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.462,3.844,12
+100,PV module 76,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.462,3.844,12
+101,PV module 77,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.462,3.844,12
+102,PV module 78,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.462,3.844,12
+103,PV module 79,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.123,3.505,12
+104,PV module 80,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.123,3.505,12
+105,PV module 81,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.123,3.505,12
+106,PV module 82,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.123,3.505,12
+107,PV module 83,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.123,3.505,12
+108,PV module 84,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.123,3.505,12
+109,PV module 85,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,3.123,3.505,12
+110,PV module 86,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,2.784,3.166,12
+111,PV module 87,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,2.784,3.166,12
+112,PV module 88,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,2.784,3.166,12
+113,PV module 89,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,2.784,3.166,12
+114,PV module 90,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,2.784,3.166,12
+115,PV module 91,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,2.784,3.166,12
+116,PV module 92,IfcSolarDevice,SOLARPANEL,PV module,pv,0.08,1.68,0.965,1.65,0.382,2.784,3.166,12
+117,Solar collector zone 16 m2 (position approximate),IfcSolarDevice,SOLARTHERMAL,Solar collector zone,collector,0.603,12.75,3.6,3.35,1.29,4.685,5.974,12
+118,Gabion wall S,IfcWall,SOLIDWALL,Wall - gabion,gabion,5.738,2.12,0.5,4.25,2.7,0.0,2.7,12
+119,Gabion wall slit sill,IfcWall,SOLIDWALL,Wall - gabion,gabion,1.5,1.5,0.5,3.0,1.0,0.0,1.0,12
+120,Gabion wall slit head,IfcWall,SOLIDWALL,Wall - gabion,gabion,1.725,1.5,0.5,3.0,1.15,1.55,2.7,12
+121,Gabion wall N,IfcWall,SOLIDWALL,Wall - gabion,gabion,11.677,4.32,0.5,8.65,2.7,0.0,2.7,12
+122,West wall a,IfcWall,SOLIDWALL,Wall,greywood,2.239,0.56,0.45,1.25,3.98,0.0,3.98,12
+123,West wall b sill,IfcWall,SOLIDWALL,Wall,greywood,1.35,1.35,0.45,3.0,1.0,0.0,1.0,12
+124,West wall b head,IfcWall,SOLIDWALL,Wall,greywood,3.28,1.35,0.45,3.0,2.43,1.55,3.98,12
+125,West wall c,IfcWall,SOLIDWALL,Wall,greywood,13.343,3.35,0.45,7.45,3.98,0.0,3.98,12
+126,V8 window,IfcWindow,WINDOW,Window / glazing,glass,0.198,0.36,0.12,3.0,0.55,1.0,1.55,12
+127,Bay end wall south,IfcWall,SOLIDWALL,Wall,blackwood,1.904,1.84,1.83,0.45,3.798,3.98,7.778,12
+128,Bay end wall north,IfcWall,SOLIDWALL,Wall,blackwood,1.904,1.84,1.83,0.45,3.798,3.98,7.778,12
+129,West bay wall 1,IfcWall,SOLIDWALL,Wall,blackwood,4.504,11.07,1.806,2.36,4.157,4.313,8.47,12
+130,West bay wall 2,IfcWall,SOLIDWALL,Wall,blackwood,3.206,7.88,1.806,1.68,4.157,4.313,8.47,12
+131,West bay wall 3,IfcWall,SOLIDWALL,Wall,blackwood,0.668,1.64,1.806,0.35,4.157,4.313,8.47,12
+132,West bay wall 4,IfcWall,SOLIDWALL,Wall,blackwood,1.985,4.88,1.806,1.04,4.157,4.313,8.47,12
+133,West bay wall 5,IfcWall,SOLIDWALL,Wall,blackwood,3.263,8.02,1.806,1.71,4.157,4.313,8.47,12
+134,West bay sill 1,IfcWall,SOLIDWALL,Wall,blackwood,0.257,1.08,0.588,1.14,0.619,4.313,4.933,12
+135,West bay head 1,IfcWall,SOLIDWALL,Wall,blackwood,0.334,1.26,0.637,1.14,0.762,7.708,8.47,12
+136,V5 window 1,IfcWindow,WINDOW,Window / glazing,glass,0.423,3.66,1.119,1.14,2.961,4.894,7.854,12
+137,West bay sill 2,IfcWall,SOLIDWALL,Wall,blackwood,0.257,1.08,0.588,1.14,0.619,4.313,4.933,12
+138,West bay head 2,IfcWall,SOLIDWALL,Wall,blackwood,0.334,1.26,0.637,1.14,0.762,7.708,8.47,12
+139,V5 window 2,IfcWindow,WINDOW,Window / glazing,glass,0.423,3.66,1.119,1.14,2.961,4.894,7.854,12
+140,West bay sill 3,IfcWall,SOLIDWALL,Wall,blackwood,0.257,1.08,0.588,1.14,0.619,4.313,4.933,12
+141,West bay head 3,IfcWall,SOLIDWALL,Wall,blackwood,0.334,1.26,0.637,1.14,0.762,7.708,8.47,12
+142,V5 window 3,IfcWindow,WINDOW,Window / glazing,glass,0.423,3.66,1.119,1.14,2.961,4.894,7.854,12
+143,West bay sill 4,IfcWall,SOLIDWALL,Wall,blackwood,0.257,1.08,0.588,1.14,0.619,4.313,4.933,12
+144,West bay head 4,IfcWall,SOLIDWALL,Wall,blackwood,0.334,1.26,0.637,1.14,0.762,7.708,8.47,12
+145,V5 window 4,IfcWindow,WINDOW,Window / glazing,glass,0.423,3.66,1.119,1.14,2.961,4.894,7.854,12
+146,East wall S,IfcWall,SOLIDWALL,Wall,blackwood,0.514,1.41,1.195,0.5,2.235,0.0,2.235,12
+147,East glazing lounge (not in A1.4),IfcWindow,WINDOW,Window / glazing,glass,2.023,14.52,0.894,5.9,2.186,0.0,2.186,12
+148,East wall mid,IfcWall,SOLIDWALL,Wall,blackwood,0.103,0.28,1.195,0.1,2.235,0.0,2.235,12
+149,East wall office sill,IfcWall,SOLIDWALL,Wall,blackwood,1.138,3.95,0.751,2.988,0.8,0.0,0.8,12
+150,East wall office head,IfcWall,SOLIDWALL,Wall,blackwood,0.031,1.81,0.476,2.988,0.147,2.088,2.235,12
+151,V6 window,IfcWindow,WINDOW,Window / glazing,glass,0.508,4.61,0.588,2.988,1.34,0.8,2.14,12
+152,East wall N,IfcWall,SOLIDWALL,Wall,blackwood,2.276,6.22,1.195,2.212,2.235,0.0,2.235,12
+153,South wall (east wing),IfcWall,SOLIDWALL,Wall,blackwood,7.025,2.54,5.331,0.45,3.997,0.0,3.997,12
+154,North wall (east),IfcWall,SOLIDWALL,Wall,blackwood,7.025,2.54,5.331,0.45,3.997,0.0,3.997,12
+155,South wall a,IfcWall,SOLIDWALL,Wall,greywood,15.718,2.47,5.2,0.45,7.613,0.0,7.613,12
+156,South wall V7 head,IfcWall,SOLIDWALL,Wall,greywood,2.113,0.64,1.34,0.45,3.734,2.088,5.822,12
+157,South wall b,IfcWall,SOLIDWALL,Wall,greywood,0.503,0.1,0.21,0.45,5.361,0.0,5.361,12
+158,V7 window,IfcWindow,WINDOW,Window / glazing,glass,0.336,0.16,1.34,0.12,2.088,0.0,2.088,12
+159,North wall a,IfcWall,SOLIDWALL,Wall,greywood,15.718,2.47,5.2,0.45,7.613,0.0,7.613,12
+160,YD1 head,IfcWall,SOLIDWALL,Wall,greywood,2.06,0.62,1.305,0.45,3.732,2.09,5.822,12
+161,YD1 entrance door,IfcDoor,DOOR,Door,door,0.327,0.16,1.305,0.12,2.09,0.0,2.09,12
+162,North wall b,IfcWall,SOLIDWALL,Wall,greywood,2.352,0.48,1.005,0.45,5.373,0.0,5.373,12
+163,V3 head,IfcWall,SOLIDWALL,Wall,greywood,3.261,1.42,2.99,0.45,2.939,2.088,5.027,12
+164,V3 window,IfcWindow,WINDOW,Window / glazing,glass,0.749,0.36,2.99,0.12,2.088,0.0,2.088,12
+165,V4 atrium west,IfcWindow,WINDOW,Window / glazing,glass,1.399,0.54,0.12,4.5,2.59,0.0,2.59,12
+166,Atrium west wall above V4,IfcWall,SOLIDWALL,Wall,greywood,5.464,2.02,0.45,4.5,2.698,2.59,5.288,12
+167,Atrium west wall rest,IfcWall,SOLIDWALL,Wall,greywood,2.594,0.49,0.45,1.09,5.288,0.0,5.288,12
+168,V4 atrium east,IfcWindow,WINDOW,Window / glazing,glass,1.399,0.54,0.12,4.5,2.59,0.0,2.59,12
+169,Atrium east wall above V4,IfcWall,SOLIDWALL,Wall,firewood,2.849,2.02,0.45,4.5,1.407,2.59,3.997,12
+170,Atrium east wall rest,IfcWall,SOLIDWALL,Wall,greywood,1.961,0.49,0.45,1.09,3.997,0.0,3.997,12
+171,Atrium brick wall,IfcWall,SOLIDWALL,Wall,brick,6.964,1.59,3.75,0.4,5.288,0.0,5.288,12
+172,Wardrobe/store wall,IfcWall,SOLIDWALL,Wall,wall,0.288,0.11,0.12,0.917,2.62,0.0,2.62,12
+173,Entrance W wall a,IfcWall,SOLIDWALL,Wall,wall,0.288,0.11,0.12,0.917,2.62,0.0,2.62,12
+174,Entrance W wall b,IfcWall,SOLIDWALL,Wall,wall,0.26,0.1,0.12,0.826,2.62,0.0,2.62,12
+175,Bath E wall,IfcWall,SOLIDWALL,Wall,wall,0.317,0.12,0.12,1.009,2.62,0.0,2.62,12
+176,Office wall,IfcWall,SOLIDWALL,Wall,wall,1.442,0.55,0.12,4.587,2.62,0.0,2.62,12
+177,Store/wardrobe wall,IfcWall,SOLIDWALL,Wall,wall,1.269,0.48,4.037,0.12,2.62,0.0,2.62,12
+178,Bath N wall,IfcWall,SOLIDWALL,Wall,wall,1.269,0.48,4.037,0.12,2.62,0.0,2.62,12
+179,Bath S wall,IfcWall,SOLIDWALL,Wall,wall,1.211,0.46,3.853,0.12,2.62,0.0,2.62,12
+180,Technical room S wall,IfcWall,SOLIDWALL,Wall,wall,1.211,0.46,3.853,0.12,2.62,0.0,2.62,12
+181,Office S wall,IfcWall,SOLIDWALL,Wall,wall,0.911,0.35,2.899,0.12,2.62,0.0,2.62,12
+182,Kitchen island,IfcFurniture,,Furniture,timber,2.609,2.84,0.954,2.972,0.92,0.0,0.92,12
+183,Bedroom partition,IfcWall,SOLIDWALL,Wall,wall,0.612,0.18,0.12,1.538,3.316,2.92,6.236,12
+184,Bedroom partition,IfcWall,SOLIDWALL,Wall,wall,0.673,0.2,0.12,1.692,3.316,2.92,6.236,12
+185,Bedroom partition,IfcWall,SOLIDWALL,Wall,wall,0.459,0.14,0.12,1.154,3.316,2.92,6.236,12
+186,Bedroom partition,IfcWall,SOLIDWALL,Wall,wall,0.23,0.07,0.12,0.577,3.316,2.92,6.236,12
+187,Bedroom partition,IfcWall,SOLIDWALL,Wall,wall,2.053,0.54,4.231,0.12,4.773,2.92,7.693,12
+188,Bedroom partition,IfcWall,SOLIDWALL,Wall,wall,2.053,0.54,4.231,0.12,4.773,2.92,7.693,12
+189,Bedroom partition,IfcWall,SOLIDWALL,Wall,wall,2.053,0.54,4.231,0.12,4.773,2.92,7.693,12
+190,Stair step 1,IfcStairFlight,,Stair step,stair,0.044,0.24,0.287,0.85,0.182,0.0,0.182,12
+191,Stair step 2,IfcStairFlight,,Stair step,stair,0.089,0.24,0.287,0.85,0.365,0.0,0.365,12
+192,Stair step 3,IfcStairFlight,,Stair step,stair,0.133,0.24,0.287,0.85,0.547,0.0,0.547,12
+193,Stair step 4,IfcStairFlight,,Stair step,stair,0.178,0.24,0.287,0.85,0.73,0.0,0.73,12
+194,Stair step 5,IfcStairFlight,,Stair step,stair,0.222,0.24,0.287,0.85,0.912,0.0,0.912,12
+195,Stair step 6,IfcStairFlight,,Stair step,stair,0.267,0.24,0.287,0.85,1.095,0.0,1.095,12
+196,Stair step 7,IfcStairFlight,,Stair step,stair,0.311,0.24,0.287,0.85,1.277,0.0,1.277,12
+197,Stair step 8,IfcStairFlight,,Stair step,stair,0.356,0.24,0.287,0.85,1.46,0.0,1.46,12
+198,Stair step 9,IfcStairFlight,,Stair step,stair,0.4,0.24,0.287,0.85,1.643,0.0,1.643,12
+199,Stair step 10,IfcStairFlight,,Stair step,stair,0.445,0.24,0.287,0.85,1.825,0.0,1.825,12
+200,Stair step 11,IfcStairFlight,,Stair step,stair,0.489,0.24,0.287,0.85,2.007,0.0,2.007,12
+201,Stair step 12,IfcStairFlight,,Stair step,stair,0.534,0.24,0.287,0.85,2.19,0.0,2.19,12
+202,Stair step 13,IfcStairFlight,,Stair step,stair,0.578,0.24,0.287,0.85,2.373,0.0,2.373,12
+203,Stair step 14,IfcStairFlight,,Stair step,stair,0.623,0.24,0.287,0.85,2.555,0.0,2.555,12
+204,Stair step 15,IfcStairFlight,,Stair step,stair,0.667,0.24,0.287,0.85,2.737,0.0,2.737,12
