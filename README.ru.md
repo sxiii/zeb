@@ -132,7 +132,7 @@
     <td><img src="Photos/16_201301_OS_N32_publication.jpg" width="400"/></td>
   </tr>
   <tr>
-    <td><img src="Photos/07_201301_OS_N140_publication.jpg" width="400"/></td>
+    <td><img src="Photos/19_201301_OS_N167.jpg" width="400"/></td>
     <td><img src="Photos/29_201301_OS_N188.jpg" width="400"/></td>
   </tr>
 </table>
