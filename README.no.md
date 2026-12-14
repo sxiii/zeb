@@ -125,14 +125,14 @@ Fotografier: Bruce Damonte, EVE, Paal-André Schwital (ArchDaily)
 <table>
   <tr>
     <td><img src="Photos/multicomfort-home-house-and-landscaping-aerial-view.jpg" width="400"/></td>
-    <td><img src="Photos/07_201301_OS_N140_publication.jpg" width="400"/></td>
+    <td><img src="Photos/10_201301_OS_N146_publication.jpg" width="400"/></td>
   </tr>
   <tr>
-    <td><img src="Photos/08_201301_OS_N142_publication.jpg" width="400"/></td>
+    <td><img src="Photos/25_201301_OS_N179.jpg" width="400"/></td>
     <td><img src="Photos/16_201301_OS_N32_publication.jpg" width="400"/></td>
   </tr>
   <tr>
-    <td><img src="Photos/27_201301_OS_N182.jpg" width="400"/></td>
+    <td><img src="Photos/07_201301_OS_N140_publication.jpg" width="400"/></td>
     <td><img src="Photos/29_201301_OS_N188.jpg" width="400"/></td>
   </tr>
 </table>
