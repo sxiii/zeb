@@ -136,3 +136,14 @@ Fotografier: Bruce Damonte, EVE, Paal-André Schwital (ArchDaily)
     <td><img src="Photos/29_201301_OS_N188.jpg" width="400"/></td>
   </tr>
 </table>
+---
+
+## ⚖️ Opphavsrett og juridisk merknad
+
+- Dette repositoriet er et personlig dokumentasjons- og læringsprosjekt. Reppositoriestrukturen, README-filene og alt som er generert av eieren (den rekonstruerte 3D-modellen, data, lister, rapporter og genereringsskript i `session/` og `session/work/`) er utgitt under [The Unlicense](LICENSE) — altså overdratt til det offentlige eiendom.
+- **Tredjepartsmaterialer dekkes IKKE av denne lisensen**: fotografier (© Bruce Damonte, EVE, Paal-André Schwital, via [ArchDaily](https://www.archdaily.com/773383/zeb-pilot-house-pilot-project-snohetta)) og ZEB-prosjektrapporter/PDF-filer eies av respektive rettighetshavere. De er samlet fra **åpne kilder** for personlig referanse og leveres som de er, uten endringer.
+- **3D-modellen er en rekonstruksjon, ikke en opptegning**: den er generert med bistand fra **Nomic.ai** (Nomic Assistant) basert på ZEB Project report no. 33-2017, og kan være unøyaktig (±0,2–0,3 m). Bruk den ikke til bygging, kostnadsberegning eller godkjennelse.
+
+## 📜 Lisens
+
+[The Unlicense](LICENSE) — se [LICENSE]-filen for detaljer.
